@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="160" height="48">
+  <defs>
+    <linearGradient id="lg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1B4F72"/>
+      <stop offset="100%" style="stop-color:#2E86AB"/>
+    </linearGradient>
+  </defs>
+  <!-- Dalga şekli -->
+  <path d="M10,35 Q20,25 30,35 Q40,45 50,35 Q60,25 70,35" stroke="#2E86AB" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- G harfi -->
+  <text x="10" y="28" font-family="Georgia,serif" font-weight="700" font-size="22" fill="url(#lg)">G</text>
+  <!-- BO yazısı -->
+  <text x="75" y="28" font-family="Georgia,serif" font-weight="700" font-size="15" fill="#1B4F72" letter-spacing="1">ÜMBET</text>
+  <!-- Alt yazı -->
+  <text x="75" y="44" font-family="Arial,sans-serif" font-weight="400" font-size="9" fill="#2E86AB" letter-spacing="3">BUTİK OTEL</text>
+</svg>
